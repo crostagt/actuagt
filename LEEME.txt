@@ -1,0 +1,30 @@
+ACTÚA | Duct-Aid — Sitio web
+==============================
+
+CÓMO VERLA
+- Descomprime la carpeta completa (no abras el index.html desde dentro del ZIP).
+- Abre "index.html" con Chrome, Edge, Firefox o Safari.
+- Necesita internet solo para cargar las tipografías (Barlow Condensed e Inter de Google Fonts).
+
+ESTRUCTURA
+index.html   -> Toda la página: estructura, estilos (dentro de <style>) y funciones (dentro de <script>).
+img/         -> Fotografías y logotipos.
+video.mp4    -> Video promocional (sección "En acción").
+music.mp3    -> Música de fondo (botón de pausa/play abajo a la izquierda).
+
+CÓMO EDITAR
+- Textos: busca la frase en index.html y cámbiala.
+- Color naranja de la marca: al inicio de <style>, la variable --o:#FF5A00.
+- Fotos: reemplaza el archivo en img/ con otro del MISMO nombre, o cambia la ruta en index.html.
+- Galería de usos, contenido del kit, comparativa y preguntas: están en listas dentro de <script>
+  (const uses, const cats, const cmp, const faqs). Cambia los textos ahí.
+- WhatsApp: busca "50257851515" y reemplázalo si cambia el número.
+- Instagram: busca "https://www.instagram.com/" y pon el enlace de la cuenta de ACTÚA.
+
+NOTAS
+- Los navegadores bloquean el audio automático hasta que el visitante interactúa
+  (scroll, clic o toque). La música arranca sola en ese momento.
+- Para publicarla: sube la carpeta completa (index.html + img + video.mp4 + music.mp3)
+  a cualquier hosting (Netlify, Vercel, Hostinger, cPanel, etc.).
+- Fotografías: Duct-Aid (sitio oficial del fabricante) y Unsplash (uso libre).
+  Confirmar con Duct-Aid el permiso para usar sus fotos de producto.
