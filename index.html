@@ -266,7 +266,8 @@ dialog h3{font-size:38px;margin-bottom:12px}dialog p{font-size:15px;color:#444}
  .hero h1{font-size:clamp(54px,15vw,80px)}
  .badge{top:20px;padding:10px 14px}.badge b{font-size:40px}
  .feats div{padding:16px 14px;font-size:14px}
- .cards,.grid{grid-template-columns:1fr}.use.wide,.use.full{grid-column:auto;aspect-ratio:4/5}
+ .cards{grid-template-columns:1fr}
+ .grid{grid-template-columns:1fr 1fr;gap:3px}.use{aspect-ratio:4/5;padding:14px}.use.wide,.use.full{grid-column:span 2;aspect-ratio:16/9}.use h3{font-size:24px}.use>b{font-size:11px}.use>p{display:none}
  .checks,.two{grid-template-columns:1fr}
  .tbl ul{padding-left:0}
  .cmp th{font-size:12px;padding:0 4px 12px}.cmp td{padding:13px 4px}.cmp td:first-child{font-size:18px}
@@ -425,9 +426,10 @@ const uses=[
  ['Trekking','u-trekking.jpg','Expediciones de varios días.','Grupo de excursionistas en la cima al atardecer',0],
  ['Ciclismo MTB','u-mtb.jpg','Descensos y rutas técnicas.','Ciclista de montaña al borde de un acantilado',0],
  ['Escalada','u-escalada.jpg','Cuando cada gramo cuenta.','Escalador en una pared de roca sobre el mar',0],
- ['Extremos','u-extremos.jpg','Nieve, agua y aire.','Esquiador saltando',0],
+ ['Extremos','u-extremos.jpg','Esquí acuático y deportes de agua.','Hombre haciendo esquí acuático en un lago',0],
  ['Aventura','duct-mochila.jpg','Siempre a la mano, colgado de tu mochila.','Kit Duct-Aid enganchado a una mochila en el bosque',0],
- ['Hogar','u-hogar.jpg','Los accidentes también pasan en casa.','Mamá con sus hijos en la cocina',2]
+ ['Volcanes','u-volcan.jpg','Ascensos y trekking de altura.','Excursionista frente a un volcán al amanecer',1],
+ ['Hogar','u-hogar.jpg','Los accidentes también pasan en casa.','Mamá con sus hijos en la cocina',1]
 ];
 document.getElementById('grid').innerHTML=uses.map((u,i)=>`<article class="use rv${u[4]===1?' wide':u[4]===2?' full':''}"><div class="ph"><img src="img/${u[1]}" alt="${u[3]}" loading="lazy"></div><b>0${i+1}</b><h3>${u[0]}</h3><p>${u[2]}</p></article>`).join('');
 
