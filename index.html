@@ -133,6 +133,8 @@ h1 span,h2 span{color:var(--o)}
 .use{position:relative;aspect-ratio:3/4;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;padding:24px}
 .use.wide{grid-column:span 2;aspect-ratio:auto}
 .use.full{grid-column:1/-1;aspect-ratio:21/8}
+.use.wide.big{aspect-ratio:16/10}
+.use.big h3{font-size:clamp(44px,4.4vw,68px)}
 .use.full .ph img{object-position:50% 30%}
 .use .ph{position:absolute;inset:0}
 .use .ph img{transition:transform 1.2s cubic-bezier(.2,.8,.2,1),filter .5s;filter:saturate(.9)}
@@ -267,7 +269,7 @@ dialog h3{font-size:38px;margin-bottom:12px}dialog p{font-size:15px;color:#444}
  .badge{top:20px;padding:10px 14px}.badge b{font-size:40px}
  .feats div{padding:16px 14px;font-size:14px}
  .cards{grid-template-columns:1fr}
- .grid{grid-template-columns:1fr 1fr;gap:3px}.use{aspect-ratio:4/5;padding:14px}.use.wide,.use.full{grid-column:span 2;aspect-ratio:16/9}.use h3{font-size:24px}.use>b{font-size:11px}.use>p{display:none}
+ .grid{grid-template-columns:1fr 1fr;gap:3px}.use{aspect-ratio:4/5;padding:14px}.use.wide,.use.full{grid-column:span 2;aspect-ratio:16/9}.use.wide.big{aspect-ratio:4/3}.use.big h3{font-size:30px}.use h3{font-size:24px}.use>b{font-size:11px}.use>p{display:none}
  .checks,.two{grid-template-columns:1fr}
  .tbl ul{padding-left:0}
  .cmp th{font-size:12px;padding:0 4px 12px}.cmp td{padding:13px 4px}.cmp td:first-child{font-size:18px}
@@ -428,10 +430,10 @@ const uses=[
  ['Escalada','u-escalada.jpg','Cuando cada gramo cuenta.','Escalador en una pared de roca sobre el mar',0],
  ['Extremos','u-extremos.jpg','Esquí acuático y deportes de agua.','Hombre haciendo esquí acuático en un lago',0],
  ['Aventura','duct-mochila.jpg','Siempre a la mano, colgado de tu mochila.','Kit Duct-Aid enganchado a una mochila en el bosque',0],
- ['Volcanes','u-volcan.jpg','Ascensos y trekking de altura.','Excursionista frente a un volcán al amanecer',1],
- ['Hogar','u-hogar.jpg','Los accidentes también pasan en casa.','Mamá con sus hijos en la cocina',1]
+ ['Volcanes','u-volcan.jpg','Ascensos y trekking de altura.','Excursionista frente a un volcán al amanecer',3],
+ ['Hogar','u-hogar.jpg','Los accidentes también pasan en casa.','Abuelo con sus nietos en la cocina',3]
 ];
-document.getElementById('grid').innerHTML=uses.map((u,i)=>`<article class="use rv${u[4]===1?' wide':u[4]===2?' full':''}"><div class="ph"><img src="img/${u[1]}" alt="${u[3]}" loading="lazy"></div><b>0${i+1}</b><h3>${u[0]}</h3><p>${u[2]}</p></article>`).join('');
+document.getElementById('grid').innerHTML=uses.map((u,i)=>`<article class="use rv${u[4]===1?' wide':u[4]===2?' full':u[4]===3?' wide big':''}"><div class="ph"><img src="img/${u[1]}" alt="${u[3]}" loading="lazy"></div><b>0${i+1}</b><h3>${u[0]}</h3><p>${u[2]}</p></article>`).join('');
 
 const cats=[
  ['Medicamentos esenciales',26,['Ibuprofeno',2],['Acetaminofén',2],['Difenhidramina',2],['Antidiarreico',2],['Aspirina',1],['Ungüento antibiótico',6],['Crema para quemaduras',4],['Bicarbonato de sodio',2],['Toallitas desinfectantes',3],['Skin-Tac',2]],
